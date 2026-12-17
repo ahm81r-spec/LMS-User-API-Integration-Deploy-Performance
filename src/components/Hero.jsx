@@ -5,6 +5,8 @@ export default function Hero() {
         src="/assets/Unlock your potential.png"
         alt="Unlock your potential"
         className="block w-full h-[clamp(340px,42vw,520px)] object-cover object-center rounded-lg z-100 brightness-[.60]"
+        width="380"
+        height="380"
         fetchPriority="high"
       />
       <div className="absolute text-center top-1/2 left-1/2 w-[min(560px,calc(100%-3rem))] -translate-x-1/2 -translate-y-1/2 text-white">
