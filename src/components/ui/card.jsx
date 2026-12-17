@@ -19,7 +19,7 @@ export function Card({ icon, alt, title, desc, onClick }) {
       <div className="mb-2">
         {icon} {alt}
       </div>
-      <h3 className="text-2xl mb-2">{title}</h3>
+      <h2 className="text-2xl mb-2">{title}</h2>
       <p>{desc}</p>
     </div>
   );
