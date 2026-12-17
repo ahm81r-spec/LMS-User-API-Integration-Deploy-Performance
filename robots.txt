@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /auth
+Disallow: /users
+Disallow: /users/
+Disallow: /assignments
+
+Sitemap: https://lms-user-api-integration-deploy-performance.netlify.app/sitemap.xml

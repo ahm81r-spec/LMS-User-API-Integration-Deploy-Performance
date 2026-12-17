@@ -2,7 +2,7 @@ export default function Hero() {
   return (
     <div className="mb-4 relative">
       <img
-        src="/assets/Unlock your potential.png"
+        src="/assets/Unlock your potential.webp"
         alt="Unlock your potential"
         className="block w-full h-[clamp(340px,42vw,520px)] object-cover object-center rounded-lg z-100 brightness-[.60]"
         width="380"
