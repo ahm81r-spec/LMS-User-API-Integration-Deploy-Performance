@@ -2,7 +2,7 @@
 
 ## Audit Overview
 
-- **Route:** `https://lms-user-api-integration-deploy-performance.netlify.app/`
+- **Route:** `/`
 - **User Action:** First Load of the website (Logout)
 - **First Commit:** `bdaa845e7ec96fa2c7031c189bfdfd1b838f3b2a`
 - **Browser Version:** Chrome 159.0.8154.107 (Official Build) (64-bit) (cohort: 159.0.8154.107 Rollout)
